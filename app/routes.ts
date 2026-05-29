@@ -13,4 +13,5 @@ export default [
     route("environments/:id", "routes/dashboard.environments.$id.tsx"),
   ]),
   route("flow/:id", "routes/flow.tsx"),
+  route("n8n-preview", "routes/n8n-preview.tsx"),
 ] satisfies RouteConfig;
